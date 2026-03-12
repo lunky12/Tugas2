@@ -1,4 +1,4 @@
-\#include <iostream>
+#include <iostream>
 using namespace std;
 
 int arr[20];  // membuat array dengan panjang data 20
@@ -16,3 +16,8 @@ void input (){
             cout << "\nArray Tidak Boleh Lebih Dari 20\n";
         }
     }
+
+    cout << endl;
+    cout << "==============================================" << endl;
+    cout << "=========== Masukan Element Array ===========" << endl;
+    cout << "==============================================" << endl;
