@@ -3,3 +3,8 @@ using namespace std;
 
 int arr[20];  // membuat array dengan panjang data 20
 int n;        // variabel jumlah data
+
+void input (){
+    while (true){
+        cout << "Masukan jumlah Data Pada Array : ";
+        cin >> n;
